@@ -1,0 +1,23 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "max_clients": 200
+  },
+  "client": {
+    "host": "127.0.0.1",
+    "port": 5000
+  },
+  "network": {
+    "connect_timeout": 5.0,
+    "send_timeout": 5.0,
+    "heartbeat_interval": 10.0,
+    "heartbeat_timeout": 30.0,
+    "frame_timeout": 15.0,
+    "max_message_bytes": 65536
+  },
+  "game": {
+    "turn_seconds": 30,
+    "reconnect_seconds": 60
+  }
+}
